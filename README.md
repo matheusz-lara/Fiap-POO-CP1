@@ -24,3 +24,8 @@ A classe `Veiculos` possui os seguintes atributos:
 | `placa` | String | Placa de identificação (8 caracteres). |
 | `gasolinaDoCarro` | double | Volume atual de combustível. |
 | `tanqueCapacidade` | double | Capacidade total do reservatório. |
+
+## Astah do projeto
+
+<img width="282" height="371" alt="image" src="https://github.com/user-attachments/assets/11de3f15-7de1-4940-9c90-82b2f477e675" />
+
