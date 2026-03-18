@@ -55,7 +55,7 @@ public String getPlaca() {
 }
 
 public void setPlaca(String placa) {
-	if ((placa != null && !placa.isBlank()) && placa.length() <= 8) {
+	if ((placa != null && !placa.isBlank()) && placa.length() == 8) {
 		this.placa = placa;
 	} else {
 		System.out.println("Placa inválida!");
